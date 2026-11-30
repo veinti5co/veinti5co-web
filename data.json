@@ -184,6 +184,50 @@
           "soldOut": false
         }
       ]
+    },
+    {
+      "id": "prod-1795998998181",
+      "title": "Cuadros Automobile",
+      "category": "Autos",
+      "badge": "NUEVO",
+      "isDigital": false,
+      "images": [],
+      "sizes": [
+        {
+          "label": "30x40 cm",
+          "thinPrice": 125000,
+          "thinPromoPrice": null,
+          "thickPrice": 145000,
+          "thickPromoPrice": null,
+          "soldOut": false
+        }
+      ]
+    },
+    {
+      "id": "prod-1795999014071",
+      "title": "Cuadros Portadas",
+      "category": "Portadas",
+      "badge": "NUEVO",
+      "isDigital": false,
+      "images": [],
+      "sizes": [
+        {
+          "label": "21x30cm",
+          "thinPrice": 88000,
+          "thinPromoPrice": null,
+          "thickPrice": 105000,
+          "thickPromoPrice": null,
+          "soldOut": false
+        },
+        {
+          "label": "30x40 cm",
+          "thinPrice": 125000,
+          "thinPromoPrice": null,
+          "thickPrice": 145000,
+          "thickPromoPrice": null,
+          "soldOut": false
+        }
+      ]
     }
   ],
   "promotions": [
